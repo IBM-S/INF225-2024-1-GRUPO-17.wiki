@@ -4,7 +4,7 @@ Welcome to the INF236-2023-2-GRUPO-10 wiki!
 
 * [Modelo de dominio](Modelo-de-dominio)
 
-* [Diagrama de contexto]()
+* [Diagrama de contexto](Diagrama-de-contexto)
 
 ## Principales objetivos
 
