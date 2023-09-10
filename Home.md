@@ -6,3 +6,12 @@ Welcome to the INF236-2023-2-GRUPO-10 wiki!
 
 * [Diagrama de contexto]()
 
+## Principales objetivos
+
+*Reducir los tiempos​
+
+*Digitalización del servicio​
+
+*Mejorar la precisión del área 
+
+## Criterios
