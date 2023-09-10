@@ -24,7 +24,13 @@ Welcome to the INF236-2023-2-GRUPO-10 wiki!
 
 * Reducir porcentaje de citas con datos incorrectos e inconsistencias con el horario.​
 
+## Actores relevantes
 
+* Secretaria(s)​
+
+* Medico(a) Imagenología​
+
+* Personal medico
 
 
 
