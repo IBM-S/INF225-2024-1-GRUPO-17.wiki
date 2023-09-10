@@ -1,2 +1,8 @@
 Welcome to the INF236-2023-2-GRUPO-10 wiki!
-aaaa
+
+## Indice
+
+* [Modelo de dominio](Modelo-de-dominio)
+
+* [Diagrama de contexto]()
+
