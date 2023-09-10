@@ -1,4 +1,3 @@
-Pagina de inicio
 
 ## Indice
 
