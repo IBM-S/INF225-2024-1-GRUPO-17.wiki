@@ -28,9 +28,9 @@ Welcome to the INF236-2023-2-GRUPO-10 wiki!
 
 * Secretaria(s)​
 
-* Medico(a) Imagenología​ (Doctor Jefe)
+* Médico(a) Imagenología​ (Doctor jefe)
 
-* Personal medico
+* Personal médico
 
 
 
