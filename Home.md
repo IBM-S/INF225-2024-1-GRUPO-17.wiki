@@ -1,9 +1,9 @@
-
 ## Indice
+
+* [Diagrama de contexto](Diagrama-de-contexto)
 
 * [Modelo de dominio](Modelo-de-dominio)
 
-* [Diagrama de contexto](Diagrama-de-contexto)
 
 ## Principales objetivos
 
@@ -12,6 +12,7 @@
 * Digitalización del servicio​
 
 * Mejorar la precisión del área 
+
 
 ## Criterios
 
@@ -22,6 +23,7 @@
 * Reducir el número de citas médicas desaprovechada.​
 
 * Reducir porcentaje de citas con datos incorrectos e inconsistencias con el horario.​
+
 
 ## Actores relevantes
 
