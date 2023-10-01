@@ -33,6 +33,8 @@
 
 * Personal médico
 
+## Diagramas de secuencias
+
 
 
 
