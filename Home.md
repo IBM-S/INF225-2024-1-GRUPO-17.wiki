@@ -35,7 +35,11 @@
 
 ## Diagramas de secuencias
 
+* Escenario 1
 
+*Escenario 2
+
+*Escenario 3
 
 
 
