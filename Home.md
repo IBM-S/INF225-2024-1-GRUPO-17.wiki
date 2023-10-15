@@ -39,11 +39,11 @@
 
 ## Diagramas de secuencias
 
-* Escenario 1
+* [Escenario 1](Diagramas-de-secuencia#diagrama-de-secuencia-hu-01)
 
-* Escenario 2
+* [Escenario 2](Diagramas-de-secuencia#diagrama-de-secuencia-hu-02)
 
-* Escenario 3
+* [Escenario 3](Diagramas-de-secuencia#diagrama-de-secuencia-hu-03)
 
 
 
