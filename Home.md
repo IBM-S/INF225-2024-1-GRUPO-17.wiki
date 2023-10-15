@@ -6,6 +6,8 @@
 
 * [Evidencias](Evidencias)
 
+* [Diagramas de secuencia](Diagramas-de-secuencia)
+
 
 ## Principales objetivos
 
