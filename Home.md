@@ -1,12 +1,10 @@
-## Indice
+## Índice
 
 * [Diagrama de contexto](Diagrama-de-contexto)
 
 * [Modelo de dominio](Modelo-de-dominio)
 
 * [Evidencias](Evidencias)
-
-* [Diagramas de secuencia](Diagramas-de-secuencia)
 
 
 ## Principales objetivos
@@ -36,6 +34,7 @@
 * Médico(a) Imagenología​ (Doctor jefe)
 
 * Personal médico
+
 
 ## Diagramas de secuencias
 
