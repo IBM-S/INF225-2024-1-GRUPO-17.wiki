@@ -4,7 +4,7 @@
 
 * [Modelo de dominio](Modelo-de-dominio)
 
-* [Evidencias levantamineto pagina](Evidencias)
+* [Evidencias levantamiento pagina](Evidencias)
 
 
 ## Principales objetivos
@@ -43,9 +43,6 @@
 * [Escenario 2](Diagramas-de-secuencia#diagrama-de-secuencia-hu-02)
 
 * [Escenario 3](Diagramas-de-secuencia#diagrama-de-secuencia-hu-03)
-
-## Evidencias levantamiento de pagina
-
 
 
 ## Pantallas trabajadas para la HU N°3
