@@ -48,5 +48,5 @@
 
 
 
-## Pantallas trabajadas para la HU 3
+## Pantallas trabajadas para la HU N°3
 
