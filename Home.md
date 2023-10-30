@@ -47,4 +47,5 @@
 
 ## Pantallas trabajadas para la HU N°3
 
+* Video
 * [Pantallas trabajadas](Pantallas-trabajadas)
