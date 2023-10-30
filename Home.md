@@ -50,4 +50,4 @@
 
 ## Pantallas trabajadas para la HU N°3
 
-* [Pantallas trabajadas](Pantallas trabajadas)
+* [Pantallas trabajadas](Pantallas-trabajadas)
