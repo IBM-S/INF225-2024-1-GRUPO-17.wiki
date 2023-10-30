@@ -1,10 +1,13 @@
-Desarrollo de HU N°3
+# Desarrollo de HU N°3
 
 ## Pagina 1 Calendario
 
+![Pagina 1](https://github.com/Zurickata/INF236-2023-2-GRUPO-10/assets/65192356/71d1c8b2-fc19-49fc-a27d-e8fffded8c7e)
 
 ## Pagina 2 Muestra de horas de maquinas del dia
 
-
+![Pagina 2](https://github.com/Zurickata/INF236-2023-2-GRUPO-10/assets/65192356/0ea8633c-034b-472f-925f-45f770d2271d)
 
 ## Pagina 3 Informacion del paciente
+
+![Pagina 3](https://github.com/Zurickata/INF236-2023-2-GRUPO-10/assets/65192356/82592f3f-6cc4-41e1-87fa-3de4c5475236)
