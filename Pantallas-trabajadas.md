@@ -16,4 +16,4 @@ El personal medico podrá hacer elección del paciente en cuestión.
 
 ![Página 3](https://github.com/Zurickata/INF236-2023-2-GRUPO-10/assets/65192356/82592f3f-6cc4-41e1-87fa-3de4c5475236)
 
-Se le mostrara al personal medico la información del paciente seleccionado y detalles extras del mismo.
+Se le mostrará al personal medico la información del paciente seleccionado y detalles extras del mismo.
