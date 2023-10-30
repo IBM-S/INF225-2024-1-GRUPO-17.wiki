@@ -50,4 +50,4 @@
 
 ## Pantallas trabajadas para la HU N°3
 
-* [Desarrollo de HU N°3]
+* ([Desarrollo de HU N°3])
