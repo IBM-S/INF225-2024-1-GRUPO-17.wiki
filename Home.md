@@ -50,4 +50,4 @@
 
 ## Pantallas trabajadas para la HU N°3
 
-* [Pantallas trabajdas]([Desarrollo de HU N°3](https://github.com/Zurickata/INF236-2023-2-GRUPO-10/wiki/Pantallas-trabajadas#desarrollo-de-hu-n3))
+* [Desarrollo de HU N°3]
