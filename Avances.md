@@ -1,4 +1,4 @@
-# HU N°3 Actor: Personal Médico
+# HU N°1
 
 ## Página 3 Información del paciente
 
