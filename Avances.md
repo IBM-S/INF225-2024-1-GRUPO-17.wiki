@@ -1,4 +1,4 @@
-# Termino de HU N°3 Actor: Personal Médico
+# HU N°3 Actor: Personal Médico
 
 ## Página 3 Información del paciente
 
