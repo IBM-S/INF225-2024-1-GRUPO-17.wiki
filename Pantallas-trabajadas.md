@@ -4,7 +4,7 @@
 
 ![Página 1](https://github.com/Zurickata/INF236-2023-2-GRUPO-10/assets/65192356/02b4facd-d0a6-4b64-ab71-e467a1fb5931)
 
-El personal medico elegirá una fecha de la cual necesita saber las horas médicas.
+El personal medico elegirá una fecha de la cual necesita saber las horas médicas. (Se actualizo el calendario)
 
 ## Página 2 Muestra de horas de maquinas del día
 
