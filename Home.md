@@ -51,6 +51,6 @@
 
 * [Video presentación](https://youtu.be/cvHO4355uLU)
 
-## Avances para HU N°1 y N°2
+## Avances para HU N°1 y finalizamos HU N°3
 
 * [Avances](Avances)
