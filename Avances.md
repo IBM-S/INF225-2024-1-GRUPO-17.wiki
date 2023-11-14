@@ -1,5 +1,3 @@
-# HU N°1
-
 ## Editar hora
 
 Agregamos la posibilidad de editar la hora de un paciente ya registrado, en caso de que llegue un paciente en estado critico y sea necesario mover el resto de horas, por lo que con esto se le da finalizado a la HU N°3 y se da comienzo a la HU N°1, se implementa registro de paciente nuevo, además se implementa inicio de sesión, que llevara a las 3 opciones que queremos implementar como lo mostramos por pantalla, luego esta la pestaña de usuario implementada anteriormente.
