@@ -10,6 +10,10 @@ Agregamos la posibilidad de editar la hora de un paciente ya registrado, en caso
 
 ![login](https://github.com/Zurickata/INF236-2023-2-GRUPO-10/assets/65192356/da62e422-e64c-4862-b319-0e4a3aad7915)
 
+## Botones generales
+
+![botones generales](https://github.com/Zurickata/INF236-2023-2-GRUPO-10/assets/65192356/ac85b9f6-c5da-4010-a166-d7e08ddcfa64)
+
 ## Información Usuario
 
 ![informacion usuario](https://github.com/Zurickata/INF236-2023-2-GRUPO-10/assets/65192356/faaecfb9-0ca0-45e0-a8cf-4138ce8423b0)
