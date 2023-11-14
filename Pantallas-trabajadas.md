@@ -2,7 +2,7 @@
 
 ## Página 1 Calendario
 
-![Página 1](https://github.com/Zurickata/INF236-2023-2-GRUPO-10/assets/65192356/71d1c8b2-fc19-49fc-a27d-e8fffded8c7e)
+![Página 1](https://github.com/Zurickata/INF236-2023-2-GRUPO-10/assets/65192356/02b4facd-d0a6-4b64-ab71-e467a1fb5931)
 
 El personal medico elegirá una fecha de la cual necesita saber las horas médicas.
 
