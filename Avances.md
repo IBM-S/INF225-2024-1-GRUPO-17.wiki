@@ -18,3 +18,8 @@ Agregamos la posibilidad de editar la hora de un paciente ya registrado, en caso
 
 ![informacion usuario](https://github.com/Zurickata/INF236-2023-2-GRUPO-10/assets/65192356/faaecfb9-0ca0-45e0-a8cf-4138ce8423b0)
 
+## Agendar hora
+
+![agendar hora](https://github.com/Zurickata/INF236-2023-2-GRUPO-10/assets/65192356/274c9805-952f-4adf-880c-b914e72472e6)
+
+
