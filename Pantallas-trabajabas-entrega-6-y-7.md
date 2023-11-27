@@ -8,13 +8,13 @@ relleno
 
 ## Página 2 Botones generales
 
-![Página 2]()
+![Página 2](https://github.com/Zurickata/INF236-2023-2-GRUPO-10/assets/65192356/9990dc8b-ed73-4400-8ab9-434716044e42)
 
 relleno
 
 ## Página 3 Editar hora
 
-![Página 3]()
+![Página 3](https://github.com/Zurickata/INF236-2023-2-GRUPO-10/assets/65192356/a895ee3b-ed18-4b3c-b7ad-13bfe1c0fc06)
 
 relleno
 
