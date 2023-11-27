@@ -24,15 +24,20 @@ relleno
 
 relleno
 
-## Página 5 Informacion del dia
+## Página 5 Información del día
 
 ![Página 5 ](https://github.com/Zurickata/INF236-2023-2-GRUPO-10/assets/65192356/fd2227e7-4ded-4a91-b9fe-0174eff7a0c3)
 
 relleno
 
-## Página 6 Información usuario
+## Página 6 Pacientes del día
 
-![Página 6 ](https://github.com/Zurickata/INF236-2023-2-GRUPO-10/assets/65192356/e1d5489e-b50c-47e0-bb18-523c35bf3925)
+![Página 6 ](https://github.com/Zurickata/INF236-2023-2-GRUPO-10/assets/65192356/8aed5eb3-1721-4fcf-9a05-37c11d0dfb6d)
 
+relleno
+
+## Página 7 Información usuario del dia
+
+![Página 7 ](https://github.com/Zurickata/INF236-2023-2-GRUPO-10/assets/65192356/77adf651-c57a-4000-b7b6-ceb9e69edbe4)
 
 relleno
