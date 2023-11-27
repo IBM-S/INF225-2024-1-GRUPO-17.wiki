@@ -61,3 +61,4 @@
 
 ## Calificación resultado proyecto
 
+Para concluir, evaluamos que alcanzamos un progreso bastante significativo en todos los aspectos. A medida que nos familiarizamos con los lenguajes de programación utilizados, logramos una coordinación efectiva para avanzar de manera colaborativa y desarrollar en conjunto. Este enfoque resultó beneficioso, ya que nos permitió llevar a cabo un trabajo coherente y con ideas bien definidas.
