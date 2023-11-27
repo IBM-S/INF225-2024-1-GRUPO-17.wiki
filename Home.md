@@ -57,5 +57,5 @@
 
 ## Avances entrega 6 y entrega 7
 
-* [Avances](Avances2)
+* [Avances](Pantallas trabajabas entrega 6 y 7)
 
