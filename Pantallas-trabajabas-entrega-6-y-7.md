@@ -29,3 +29,10 @@ relleno
 ![Página 5 ]()
 
 relleno
+
+## Página 6 Información usuario
+
+![Página 6 ](https://github.com/Zurickata/INF236-2023-2-GRUPO-10/assets/65192356/e1d5489e-b50c-47e0-bb18-523c35bf3925)
+
+
+relleno
