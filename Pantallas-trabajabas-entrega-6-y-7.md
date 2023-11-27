@@ -26,7 +26,7 @@ relleno
 
 ## Página 5 Informacion del dia
 
-![Página 5 ]()
+![Página 5 ](https://github.com/Zurickata/INF236-2023-2-GRUPO-10/assets/65192356/fd2227e7-4ded-4a91-b9fe-0174eff7a0c3)
 
 relleno
 
