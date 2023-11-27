@@ -28,7 +28,7 @@ Solución HU 2.
 
 ![Página 5 ](https://github.com/Zurickata/INF236-2023-2-GRUPO-10/assets/65192356/fd2227e7-4ded-4a91-b9fe-0174eff7a0c3)
 
-Solución HU 2.
+Solución HU 3.
 
 ## Página 6 Pacientes del día
 
