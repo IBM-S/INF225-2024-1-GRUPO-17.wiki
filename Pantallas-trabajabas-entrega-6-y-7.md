@@ -14,7 +14,7 @@ relleno
 
 ## Página 3 Editar hora
 
-![Página 3](https://github.com/Zurickata/INF236-2023-2-GRUPO-10/assets/65192356/a895ee3b-ed18-4b3c-b7ad-13bfe1c0fc06)
+![Página 3](https://github.com/Zurickata/INF236-2023-2-GRUPO-10/assets/65192356/0da1cff1-3cd5-42d7-beb5-6913196b446e)
 
 relleno
 
