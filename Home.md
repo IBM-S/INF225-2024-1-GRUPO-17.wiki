@@ -54,3 +54,8 @@
 ## Avances para HU N°1 y finalizamos HU N°3
 
 * [Avances](Avances)
+
+## Avances entrega 6 y entrega 7
+
+* [Avances](Avances2)
+
