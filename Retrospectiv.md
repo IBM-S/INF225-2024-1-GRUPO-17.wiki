@@ -2,9 +2,9 @@
 
 ## Alcanzados:
 ### Recognized:
-### a) Stakeholder group identified: Se identificó al cliente (enfermera), al ayudante y el profesor como evaluadores y apoyo, además a los usuarios.
-### b) Key stakeholders groups represented: Los grupos clave son el cliente (enfermera) y los usuarios del software (tecnólogos, secretaria, etc).
-### c) Responsibilities defined: La enfermera y el profesor tomarán la responsabilidad de evaluar los avances del proyecto mientras que el ayudante será un apoyo para el desarrollo de este.
+    a) Stakeholder group identified: Se identificó al cliente (enfermera), al ayudante y el profesor como evaluadores y apoyo, además a los usuarios.
+    b) Key stakeholders groups represented: Los grupos clave son el cliente (enfermera) y los usuarios del software (tecnólogos, secretaria, etc).
+    c) Responsibilities defined: La enfermera y el profesor tomarán la responsabilidad de evaluar los avances del proyecto mientras que el ayudante será un apoyo para el desarrollo de este.
 Represented: 
 Responsibilities agreed: Todos los stakeholders estaban de acuerdo con sus responsabilidades en el proyecto.
 Representatives authored: Omitido por el contexto del Proyecto.
