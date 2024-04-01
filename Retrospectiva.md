@@ -244,12 +244,12 @@
 
 # Alphas a tomar en cuenta
 
-Software System: En el proyecto anterior, se desconocía mucho sobre las tecnologías a utilizar y sobre el proceso de desarrollo de software, produciendo que no se complete totalmente el proyecto y las partes que hayan sido completadas se encuentren desordenadas y/o ineficientes, las medidas a seguir para mitigar estos problemas son las siguientes:
+**Software System:** En el proyecto anterior, se desconocía mucho sobre las tecnologías a utilizar y sobre el proceso de desarrollo de software, produciendo que no se complete totalmente el proyecto y las partes que hayan sido completadas se encuentren desordenadas y/o ineficientes, las medidas a seguir para mitigar estos problemas son las siguientes:
  -   a) Mejor preparación: utilizando la experiencia y el conocimiento adquirido podremos abordar de mejor manera esta continuación al proyecto base.
  -   b) Proponer un Patron: a falta de implementar un patrón en el proyecto anterior, planteamos utilizar el patrón Modelo-Vista-Controlador, el cual entregará orden y nos permitirá separar componentes del sistema.
  -   c) Estar preparados para realizar cambios en las tecnologías: en el proyecto anterior hubo problemas con la base de datos, por lo que si este problema se mantiene, estaremos preparados para migrar a una base de datos con la cual el equipo se sienta más cómodo y familiarizado.
 
-Requirements: Tomando en cuenta el contexto del proyecto anterior y los resultados que esperaba el cliente y los usuarios, el cumplir con los requerimientos es de suma importancia. Al ser un sistema de atención médico, el impacto negativo de no construir una solución que cumpla con los requerimientos podría no solo dejar al cliente con los mismos problemas que presentó en un inicio, sino que también podría empeorar algunos de estos problemas (volver más confusa y lenta la toma de horas, perder información sobre pacientes, perder información sobre los horarios, etc.), las medidas para mitigar estos problemas son las siguientes:
+**Requirements:** Tomando en cuenta el contexto del proyecto anterior y los resultados que esperaba el cliente y los usuarios, el cumplir con los requerimientos es de suma importancia. Al ser un sistema de atención médico, el impacto negativo de no construir una solución que cumpla con los requerimientos podría no solo dejar al cliente con los mismos problemas que presentó en un inicio, sino que también podría empeorar algunos de estos problemas (volver más confusa y lenta la toma de horas, perder información sobre pacientes, perder información sobre los horarios, etc.), las medidas para mitigar estos problemas son las siguientes:
  -   a) Mayor comunicación con clientes/usuarios: aumentar la cantidad de reuniones, la duración de las mismas, entre otras. 
  -   b) Testeo del Software: permitirle a los usuarios y clientes manipular el software por ellos mismos, para así obtener feedback.
 
