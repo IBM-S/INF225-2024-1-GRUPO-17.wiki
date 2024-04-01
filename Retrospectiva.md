@@ -4,22 +4,22 @@
 ### Recognized:
  -   a) Stakeholder group identified: Se identificó al cliente (enfermera), al ayudante y el profesor como evaluadores y apoyo, además a los usuarios.
  -   b) Key stakeholders groups represented: Los grupos clave son el cliente (enfermera) y los usuarios del software (tecnólogos, secretaria, etc).
-####   c) Responsibilities defined: La enfermera y el profesor tomarán la responsabilidad de evaluar los avances del proyecto mientras que el ayudante será un apoyo para el desarrollo de este.
+ -   c) Responsibilities defined: La enfermera y el profesor tomarán la responsabilidad de evaluar los avances del proyecto mientras que el ayudante será un apoyo para el desarrollo de este.
 ### Represented: 
-Responsibilities agreed: Todos los stakeholders estaban de acuerdo con sus responsabilidades en el proyecto.
-Representatives authored: Omitido por el contexto del Proyecto.
-Collaboration approach agreed: Se definió que el cliente iba a venir cada cierto tiempo a ver los avances de los equipos para poder tener feedback.
-Way of working supported & respected: Los stakeholders respetaron y apoyaron la forma de trabajo del grupo. 
+ -   a) Responsibilities agreed: Todos los stakeholders estaban de acuerdo con sus responsabilidades en el proyecto.
+ -   b) Representatives authored: Omitido por el contexto del Proyecto.
+ -   c) Collaboration approach agreed: Se definió que el cliente iba a venir cada cierto tiempo a ver los avances de los equipos para poder tener feedback.
+ -   d) Way of working supported & respected: Los stakeholders respetaron y apoyaron la forma de trabajo del grupo. 
 ### Involved:
-Representatives assist the team: Hay reuniones cada cierto tiempo con el cliente para responder las dudas.
-Timely feedback and decisions provided: el profesor, ayudante y el cliente nos daban retroalimentación en base a las entregas.
-Changes promptly communicated: En cada hito, se anotaban los cambios en la wiki y se presentaban al ayudante. 
+ -   a) Representatives assist the team: Hay reuniones cada cierto tiempo con el cliente para responder las dudas.
+ -   b) Timely feedback and decisions provided: el profesor, ayudante y el cliente nos daban retroalimentación en base a las entregas.
+ -   c) Changes promptly communicated: En cada hito, se anotaban los cambios en la wiki y se presentaban al ayudante. 
 In Agreement:
-Minimal expectations agreed: Se cumplió con lo mínimo en base a que era el primer proyecto de desarrollo de software.
-Rep’s happy with their involvement: Omitido por el contexto del Proyecto.
-Rep’s input valued: se evaluó y se utilizó mucho la información dada por el cliente
-Team’s input valued: se evaluó y se utilizó mucho la información dada por el equipo al proyecto.
-Priorities clear & perspectives balanced: Las prioridades sobre qué desarrollar estuvieron claras desde un principio, todo el equipo y los stakeholders tuvieron la misma visión del proyecto final.
+ -   a) Minimal expectations agreed: Se cumplió con lo mínimo en base a que era el primer proyecto de desarrollo de software.
+ -   b) Rep’s happy with their involvement: Omitido por el contexto del Proyecto.
+ -   c) Rep’s input valued: se evaluó y se utilizó mucho la información dada por el cliente
+ -   d) Team’s input valued: se evaluó y se utilizó mucho la información dada por el equipo al proyecto.
+ -   e) Priorities clear & perspectives balanced: Las prioridades sobre qué desarrollar estuvieron claras desde un principio, todo el equipo y los stakeholders tuvieron la misma visión del proyecto final.
 
 No alcanzados:
 Satisfied for Deployment:.
