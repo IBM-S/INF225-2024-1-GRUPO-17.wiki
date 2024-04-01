@@ -5,12 +5,12 @@
 ####   a) Stakeholder group identified: Se identificó al cliente (enfermera), al ayudante y el profesor como evaluadores y apoyo, además a los usuarios.
 ####   b) Key stakeholders groups represented: Los grupos clave son el cliente (enfermera) y los usuarios del software (tecnólogos, secretaria, etc).
 ####   c) Responsibilities defined: La enfermera y el profesor tomarán la responsabilidad de evaluar los avances del proyecto mientras que el ayudante será un apoyo para el desarrollo de este.
-Represented: 
+### Represented: 
 Responsibilities agreed: Todos los stakeholders estaban de acuerdo con sus responsabilidades en el proyecto.
 Representatives authored: Omitido por el contexto del Proyecto.
 Collaboration approach agreed: Se definió que el cliente iba a venir cada cierto tiempo a ver los avances de los equipos para poder tener feedback.
 Way of working supported & respected: Los stakeholders respetaron y apoyaron la forma de trabajo del grupo. 
-Involved:
+### Involved:
 Representatives assist the team: Hay reuniones cada cierto tiempo con el cliente para responder las dudas.
 Timely feedback and decisions provided: el profesor, ayudante y el cliente nos daban retroalimentación en base a las entregas.
 Changes promptly communicated: En cada hito, se anotaban los cambios en la wiki y se presentaban al ayudante. 
