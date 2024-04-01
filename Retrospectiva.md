@@ -14,7 +14,7 @@
  -   a) Representatives assist the team: Hay reuniones cada cierto tiempo con el cliente para responder las dudas.
  -   b) Timely feedback and decisions provided: el profesor, ayudante y el cliente nos daban retroalimentación en base a las entregas.
  -   c) Changes promptly communicated: En cada hito, se anotaban los cambios en la wiki y se presentaban al ayudante. 
-In Agreement:
+### In Agreement:
  -   a) Minimal expectations agreed: Se cumplió con lo mínimo en base a que era el primer proyecto de desarrollo de software.
  -   b) Rep’s happy with their involvement: Omitido por el contexto del Proyecto.
  -   c) Rep’s input valued: se evaluó y se utilizó mucho la información dada por el cliente
