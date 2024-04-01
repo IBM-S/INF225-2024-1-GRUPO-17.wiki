@@ -30,7 +30,7 @@ Satisfied: No alcanzado.
 
 
 
-Opportunity
+# Opportunity
 
 Alcanzados:
 Identified: 
@@ -64,7 +64,7 @@ Solution worth deploying: No alcanzado.
 Stakeholders satisfied: No alcanzado.
 Benefit Accrued: No alcanzado.
 
-Software System
+# Software System
 
 Alcanzado:
 Architecture Selected: 
@@ -89,7 +89,7 @@ Ready: No alcanzado.
 Operational: No alcanzado.
 Retired: No alcanzado.
 
-Work
+# Work
 
 Alcanzado:
 Initiated: 
@@ -130,7 +130,7 @@ Commitments consistently met: Se estuvo comprometido con el trabajo.
 Concluded: No alcanzado.
 Closed: No alcanzado.
 
-Way of Working
+# Way of Working
 
 Alcanzado:
 Principles Established: 
@@ -163,7 +163,7 @@ Inspected and adapted by whole team: Al tener a cada persona del equipo viendo e
 Working Well: No alcanzado.
 Retired: No alcanzado.
 
-Team
+# Team
 
 Alcanzado:
 Seeded: 
@@ -202,7 +202,7 @@ Rework and backtracking minimized: No alcanzado.
 Waste continuously eliminated: No alcanzado. 
 Adjourned:No alcanzado
 
-Requirements:
+# Requirements:
 
 Alcanzado:
 Conceived:
@@ -239,7 +239,7 @@ Testable: No alcanzado.
 Addressed: No alcanzado.
 Fulfilled: No alcanzado.
 
-Alphas a tomar en cuenta
+# Alphas a tomar en cuenta
 
 Software System: En el proyecto anterior, se desconocía mucho sobre las tecnologías a utilizar y sobre el proceso de desarrollo de software, produciendo que no se complete totalmente el proyecto y las partes que hayan sido completadas se encuentren desordenadas y/o ineficientes, las medidas a seguir para mitigar estos problemas son las siguientes:
 Mejor preparación: utilizando la experiencia y el conocimiento adquirido podremos abordar de mejor manera esta continuación al proyecto base.
@@ -250,7 +250,7 @@ Requirements: Tomando en cuenta el contexto del proyecto anterior y los resultad
 Mayor comunicación con clientes/usuarios: aumentar la cantidad de reuniones, la duración de las mismas, entre otras. 
 Testeo del Software: permitirle a los usuarios y clientes manipular el software por ellos mismos, para así obtener feedback.
 
-Identificación de Riesgos
+# Identificación de Riesgos
 
 Descripción del riesgo: Falta de un patrón claro para el Sistema de Software
 -Objetivo afectado: Producción del Software
