@@ -6,6 +6,8 @@
 
 * [Evidencias levantamiento pagina](Evidencias)
 
+* [Retrospectiva](Retrospectiva)
+
 
 ## Principales objetivos
 
