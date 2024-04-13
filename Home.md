@@ -40,29 +40,8 @@
 
 ## Diagramas de secuencias
 
-* [Escenario 1](Diagramas-de-secuencia#diagrama-de-secuencia-hu-01)
-
-* [Escenario 2](Diagramas-de-secuencia#diagrama-de-secuencia-hu-02)
-
-* [Escenario 3](Diagramas-de-secuencia#diagrama-de-secuencia-hu-03)
-
 
 ## Pantallas trabajadas para la HU N°3
 
 * [Pantallas trabajadas](Pantallas-trabajadas)
 
-* [Video presentación](https://youtu.be/cvHO4355uLU)
-
-## Avances para HU N°1 y finalizamos HU N°3
-
-* [Avances](Avances)
-
-## Avances entrega 6 y entrega 7
-
-* [Trabajo final](Pantallas-trabajabas-entrega-6-y-7)
-
-## Calificación resultado proyecto
-
-Para concluir, evaluamos que alcanzamos un progreso bastante significativo en todos los aspectos. A medida que nos familiarizamos con los lenguajes de programación utilizados, logramos una coordinación efectiva para avanzar de manera colaborativa y desarrollar en conjunto. Este enfoque resultó beneficioso, ya que nos permitió llevar a cabo un trabajo coherente y con ideas bien definidas.
-
-Podemos decir que nuestro resultado fue exitoso.
