@@ -6,7 +6,7 @@
 
 * [Retrospectiva](Retrospectiva) 
 
-* [Mo](Modelo)
+* [Mo](Modelo-de-dominio)
 
 
 ## Principales objetivos
