@@ -8,6 +8,10 @@
 
 * [Retrospectiva](Retrospectiva)
 
+* []
+
+* [Modelo de dominio](Modelo de dominio)
+
 
 ## Principales objetivos
 
