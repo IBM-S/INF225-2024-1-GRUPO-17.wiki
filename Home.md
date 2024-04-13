@@ -6,7 +6,7 @@
 
 * [Evidencias levantamiento pagina](Modelo de dominio 2024‐1)
 
-* [Retrospectiva](Retrospectiva)
+* [Retrospectiva](Retrospectiva (2024‐1))
 
 
 ## Principales objetivos
