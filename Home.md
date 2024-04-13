@@ -1,12 +1,14 @@
 ## Índice
 
-* [Diagrama de contexto](Diagrama-de-contexto)
-
-* [Modelo de dominio](Modelo de dominio)
-
 * [Retrospectiva](Retrospectiva) 
 
+* [Diagrama de contexto](Diagrama-de-contexto)
+
 * [Modelo de dominio](Modelo-de-dominio)
+
+* [Proceso descrito por el cliente](Proceso-descrito-por-el-cliente)
+
+* [Nuevas historias de usuario](Historia-de-usuario)
 
 
 ## Principales objetivos
