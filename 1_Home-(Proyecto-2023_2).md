@@ -59,7 +59,7 @@
 
 ## Avances entrega 6 y entrega 7
 
-* [Trabajo final](Pantallas trabajabas hito 6 y 7 (2023_2))
+* [Trabajo final](Pantallas-trabajadas-hito-6-y-7-(2023_2))
 
 ## Calificación resultado proyecto
 
