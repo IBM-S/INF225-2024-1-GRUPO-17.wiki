@@ -1,6 +1,6 @@
 ## Índice
 
-* [Diagrama de contexto](Diagrama%20de%20contexto%20%282023%2D2%29)
+* [Diagrama de contexto](Diagrama-de-contexto-(2023_2))
 
 * [Modelo de dominio](Modelo-de-dominio)
 
