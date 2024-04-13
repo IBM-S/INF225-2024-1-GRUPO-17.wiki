@@ -4,7 +4,7 @@
 
 * [aaa](Modelo de dominio 2024‐1)
 
-* [Evidencias levantamiento pagina](Evidencias)
+* [Evidencias levantamiento pagina](Modelo de dominio 2024‐1)
 
 * [Retrospectiva](Retrospectiva)
 
