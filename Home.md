@@ -6,9 +6,9 @@
 
 * [Evidencias levantamiento pagina](Modelo de dominio 2024‐1)
 
-* [Retrospectiva](Retrospectiva)
+* [Retrospectiva](Retrospectiva) 
 
-* []
+* [Modelo de dominio2](Modelo de dominio2)
 
 * [Modelo de dominio](Modelo de dominio)
 
