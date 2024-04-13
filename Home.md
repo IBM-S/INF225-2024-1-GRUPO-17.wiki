@@ -2,7 +2,7 @@
 
 * [Diagrama de contexto](Diagrama-de-contexto)
 
-* [aaa](Modelo de dominio 2024‐1)
+* [Modelo de dominio](Modelo de dominio)
 
 * [Evidencias levantamiento pagina](Modelo de dominio 2024‐1)
 
