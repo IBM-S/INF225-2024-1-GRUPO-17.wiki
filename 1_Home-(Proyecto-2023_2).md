@@ -2,9 +2,9 @@
 
 * [Diagrama de contexto](Diagrama-de-contexto-(2023_2))
 
-* [Modelo de dominio](Modelo-de-dominio)
+* [Modelo de dominio](Modelo-de-dominio-(2023_2))
 
-* [Evidencias levantamiento pagina](Evidencias)
+* [Evidencias levantamiento pagina](Evidencias-(2023_2))
 
 * [Retrospectiva](Retrospectiva)
 
@@ -40,26 +40,26 @@
 
 ## Diagramas de secuencias
 
-* [Escenario 1](Diagramas-de-secuencia#diagrama-de-secuencia-hu-01)
+* [Escenario 1](Diagramas-de-secuencia#diagrama-de-secuencia-hu-01-(2023_2))
 
-* [Escenario 2](Diagramas-de-secuencia#diagrama-de-secuencia-hu-02)
+* [Escenario 2](Diagramas-de-secuencia#diagrama-de-secuencia-hu-02-(2023_2))
 
-* [Escenario 3](Diagramas-de-secuencia#diagrama-de-secuencia-hu-03)
+* [Escenario 3](Diagramas-de-secuencia#diagrama-de-secuencia-hu-03-(2023_2))
 
 
 ## Pantallas trabajadas para la HU N°3
 
-* [Pantallas trabajadas](Pantallas-trabajadas)
+* [Pantallas trabajadas](Pantallas-trabajadas-(2023_2))
 
 * [Video presentación](https://youtu.be/cvHO4355uLU)
 
 ## Avances para HU N°1 y finalizamos HU N°3
 
-* [Avances](Avances)
+* [Avances](Avances-(2023_2))
 
 ## Avances entrega 6 y entrega 7
 
-* [Trabajo final](Pantallas-trabajabas-entrega-6-y-7)
+* [Trabajo final](Pantallas-trabajabas-entrega-6-y-7-(2023_2))
 
 ## Calificación resultado proyecto
 
