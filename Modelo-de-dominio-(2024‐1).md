@@ -1,1 +1,1 @@
-![image](https://github.com/IBM-S/INF225-2024-1-GRUPO-17/assets/65192356/a1a131c1-74dd-4188-a067-b962ff5aac54)
+![Modelo de dominio](https://github.com/IBM-S/INF225-2024-1-GRUPO-17/assets/65192356/070b1ff4-0818-440e-8f45-a6182ba5b195)
