@@ -35,7 +35,7 @@ Un centro de salud actualmente se encuentra en un proceso de modernización de l
   2) El tecnólogo médico asignado realiza el examen.
 
 ## Registro de Datos y Resultados:
-  1) Durante el examen o consulta, se registran los datos relevantes del paciente y los resultados obtenidos.
+  1) Durante el examen o consulta, se registran los datos del paciente y los resultados obtenidos.
   2) Los resultados del examen son revisados por el médico radiólogo y/o el profesional correspondiente.
 
 ## Entrega de Resultados:
