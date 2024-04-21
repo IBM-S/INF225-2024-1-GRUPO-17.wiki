@@ -14,11 +14,5 @@
 
 * [Actores Relevantes (Hito 2)](Actores-Relevantes)
 
-
-## Diagramas de secuencias
-
-
-## Pantallas trabajadas para la HU N°3
-
-* [Pantallas trabajadas](Pantallas-trabajadas)
+* [Pantallas Trabajadas (Hito 2)](Pantallas-Trabajadas-Hito-2)
 
