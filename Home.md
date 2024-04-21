@@ -8,7 +8,9 @@
 
 * [Proceso descrito por el cliente (Hito 2)](Proceso-descrito-por-el-cliente)
 
-* [Nuevas historias de usuario](Historias-de-usuario)
+* [Nuevas historias de usuario (Hito 2)](Historias-de-usuario)
+
+* [Objetivos y Criterios de éxito del Proyecto (Hito 2)](Objetivos-y-Criterios)
 
 
 ## Principales objetivos
