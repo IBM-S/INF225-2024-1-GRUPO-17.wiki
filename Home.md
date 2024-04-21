@@ -1,12 +1,12 @@
 ## Índice
 
-* [Retrospectiva](Retrospectiva) 
+* [Retrospectiva (Hito 1)](Retrospectiva) 
 
-* [Diagrama de contexto](Diagrama-de-contexto)
+* [Diagrama de contexto (Hito 2)](Diagrama-de-contexto)
 
-* [Modelo de dominio](Modelo-de-dominio)
+* [Modelo de dominio (Hito 2)](Modelo-de-dominio)
 
-* [Proceso descrito por el cliente](Proceso-descrito-por-el-cliente)
+* [Proceso descrito por el cliente (Hito 2)](Proceso-descrito-por-el-cliente)
 
 * [Nuevas historias de usuario](Historias-de-usuario)
 
