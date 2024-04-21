@@ -8,7 +8,7 @@
 
 * [Proceso descrito por el cliente](Proceso-descrito-por-el-cliente)
 
-* [Nuevas historias de usuario](Historia-de-usuario)
+* [Nuevas historias de usuario](Historias-de-usuario)
 
 
 ## Principales objetivos
