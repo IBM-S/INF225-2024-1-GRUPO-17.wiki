@@ -35,9 +35,15 @@
 
 * Secretaria(s)​
 
-* Médico(a) Imagenología​ (Doctor jefe)
+* TENS
 
-* Personal médico
+* Jefe de Unidad
+
+* Tecnólogos Médicos
+
+* Médicos Radiólogos
+
+* Pacientes
 
 
 ## Diagramas de secuencias
