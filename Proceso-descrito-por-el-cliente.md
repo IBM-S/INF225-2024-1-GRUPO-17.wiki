@@ -1,6 +1,6 @@
 # Solicitud de Hora por parte del Paciente:
-  1) El paciente desea agendar una hora para un examen o consulta en el servicio de imagenología.
-  2) El paciente puede realizar esta solicitud de varias formas:  
+1. El paciente desea agendar una hora para un examen o consulta en el servicio de imagenología.
+2. El paciente puede realizar esta solicitud de varias formas:  
      a) Llamando por teléfono a la unidad de imagenología.  
      b) Visitando personalmente a la secretaria del área de imagenología.  
      c) Utilizando el sitio web para agendar horas.  
