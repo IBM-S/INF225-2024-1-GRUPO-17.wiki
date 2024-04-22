@@ -14,14 +14,20 @@ Se ha creado una nueva Historia de Usuario que aborda la disponibilidad de los t
 
 ![imagen](https://github.com/IBM-S/INF225-2024-1-GRUPO-17/assets/65192356/10ad7313-53ba-436d-90c8-e6ffc41fd098)
 
+Se creo un nuevo login para el paciente ya que tener el de los medicos y el paciente en el mismo podia causar problemas, por ejemplo si un medico se registraba como un paciente falso.
+
 ## Central Paciente
 
 ![image](https://github.com/IBM-S/INF225-2024-1-GRUPO-17/assets/65192356/52da1f56-897d-49cf-9b26-9bdf85b1b883)
 
-## Agregar hora y mostrar horas
+Se creo la central paciente, donde se muestran las principales acciones que puede hacer
+
+## Agregar hora y mostrar horas paciente
 
 ![imagen](https://github.com/IBM-S/INF225-2024-1-GRUPO-17/assets/65192356/84bae2b9-a853-4d22-8c09-5f1a1248ddc1)
 
+Tambien se agrego la historia de usuario donde el usuario puede ver sus horas medicas disponibles, y ademas agregamos a que pudiera agendar horas
 
+En los siguientes hitos se mejorara la interfaz de usuario
 
 
