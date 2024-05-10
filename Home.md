@@ -20,4 +20,4 @@
 
 * [Test HU 2 (Hito 3)](Test-Hu-2-Hito-3) 
 
-* [Test HU 3 (hito 3)](test-HU3-(hito-3))
+* [Tests HU 3 (hito 3)](test-HU3-(hito-3))
