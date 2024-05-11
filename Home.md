@@ -22,4 +22,4 @@
 
 * [Tests HU 3 (hito 3)](test-HU3-(hito-3))
 
-* [Frontend desarrollado HU 1](Test-Hu-1_front) 
+* [Frontend desarrollado: "Visualizar horas medicas por el tipo de examen"](Test-Hu-1_front) 
