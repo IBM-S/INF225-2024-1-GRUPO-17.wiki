@@ -1,0 +1,1 @@
+Se desarrollo el código para la HU: "Visualizar horas medicas por el tipo de examen" y se incorporo a la plataforma.
