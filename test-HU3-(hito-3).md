@@ -9,4 +9,4 @@ Resultados de los Tests: el archivo "test_HU_3_1.py" relacionado a los tests se 
 ![deletetesat](https://github.com/IBM-S/INF225-2024-1-GRUPO-17/assets/74991489/eb0d5007-9155-42c0-ae54-355ad7fd4186)
 
 Resultados de los Tests: el archivo "test_HU_3_2.py" relacionado a los tests se encuentra en la branch "Tests"
-![updateTest](https://github.com/IBM-S/INF225-2024-1-GRUPO-17/assets/74991489/e8264d23-5855-4bd5-894a-5fbfd9034158)
+![WhatsApp Image 2024-06-04 at 14 39 57_04e2dae7](https://github.com/IBM-S/INF225-2024-1-GRUPO-17/assets/74991489/682602da-acb3-4de6-9c6d-6eab8d20a75d)
