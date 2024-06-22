@@ -23,3 +23,5 @@
 * [Tests HU 3 (hito 3)](test-HU3-(hito-3))
 
 * [Frontend desarrollado: "Visualizar horas medicas por el tipo de examen"](Test-Hu-1_front) 
+
+* [Quality Issues (hito 5)](quality-issues)
