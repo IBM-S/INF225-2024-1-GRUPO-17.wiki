@@ -15,4 +15,16 @@ En nuestro codigo hicimos el cambio en los archivos que se mencionaban y disminu
 
 # 3 Quality issue: Unknown property 'class' found, use 'className' instead
 
-Al igual que el anterior Quality Issue, este ocurre por un mal uso del atributo class en lugar de className en JSX. La aplicacion lo reconoce como una severidad baja.
+Al igual que el anterior Quality Issue, este ocurre por un mal uso del atributo class en lugar de className en JSX. La aplicación lo reconoce como una severidad baja. Esto puede generar confusión y ambigüedad.
+
+React tiene su propio set de propiedades y atributos, y es esencial evitar usar propiedades desconocidas o invalidad para prevenir comportamientos inesperados.
+
+Las recomendaciones hechas por SonarQube es cambiar class por className. En nuestro codigo hicimos el cambio en los archivos que se mencionaban y disminuimos en aproximadamente 50 las severidades bajas.
+
+
+
+
+# Menciones
+
+Basado en la información de los Issues que nos mencionaba SonarQube (por ejemplo tags como duplicate), se llego a la conclusión de eliminar varios archivos que no se ocupaban. Esto ayudo a la mantenibilidad y legibilidad del código.
+
