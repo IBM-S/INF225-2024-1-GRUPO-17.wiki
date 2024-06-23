@@ -13,5 +13,6 @@ Hoisting en pocas palabras se refiere a un mecanismo del lenguaje JavaScript que
 En ambos casos el problema se soluciona con cambiar el uso de var por let o const. La aplicacion recomienda hacer el cambio a let ya que ayudara a disminuir muchos de los problemas.
 En nuestro codigo hicimos el cambio en los archivos que se mencionaban y disminuimos en aproximadamente 300 las severidades altas.
 
-# 3 Quality issue: 
+# 3 Quality issue: Unknown property 'class' found, use 'className' instead
 
+Al igual que el anterior Quality Issue, este ocurre por un mal uso del atributo class en lugar de className en JSX. La aplicacion lo reconoce como una severidad baja.
