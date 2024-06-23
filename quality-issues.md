@@ -17,12 +17,9 @@ En nuestro codigo hicimos el cambio en los archivos que se mencionaban y disminu
 
 Al igual que el anterior Quality Issue, este ocurre por un mal uso del atributo class en lugar de className en JSX. La aplicación lo reconoce como una severidad baja. Esto puede generar confusión y ambigüedad.
 
-React tiene su propio set de propiedades y atributos, y es esencial evitar usar propiedades desconocidas o invalidad para prevenir comportamientos inesperados.
+React tiene su propio set de propiedades y atributos, y es esencial evitar usar propiedades desconocidas o invalidas para prevenir comportamientos inesperados.
 
-Las recomendaciones hechas por SonarQube es cambiar class por className. En nuestro codigo hicimos el cambio en los archivos que se mencionaban y disminuimos en aproximadamente 50 las severidades bajas.
-
-
-
+Las recomendaciones hechas por SonarQube es cambiar class por className. En nuestro código hicimos el cambio en los archivos que se mencionaban y disminuimos en aproximadamente 50 las severidades bajas.
 
 # Menciones
 
