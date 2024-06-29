@@ -26,4 +26,4 @@
 
 * [Quality Issues (hito 5)](quality-issues)
 
-* [Apache Jmeter (Hito 5)](Apache-Jmeter-(Hito 5))
+* [Apache Jmeter (Hito 5)](Apache-Jmeter-Hito-5)
