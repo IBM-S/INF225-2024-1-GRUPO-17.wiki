@@ -33,3 +33,8 @@ Las recomendaciones hechas por SonarQube indican cambiar class por className. En
 
 Basado en la información de los Issues que nos mencionaba SonarQube como tags como duplicate, unused, bad-practice, se llego a la conclusión de eliminar varios archivos que no se ocupaban, que estaban duplicados y hacer cambios en el código. Esto ayudo a la mantenibilidad y legibilidad del código.
 
+Luego de todo lo anterior asi que quedo las issues totales, el antes y el despues:
+
+![image](https://github.com/IBM-S/INF225-2024-1-GRUPO-17/assets/65192356/b506f05c-ad7e-40b4-9c40-e01a2cde807f)
+
+Disminuyendo las Issues en un 90%.
