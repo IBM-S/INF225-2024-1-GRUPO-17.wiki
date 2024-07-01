@@ -8,7 +8,8 @@ Se puede observar que hay aproximadamente 9.6k Issues.
 
 # 1 Quality issue: Unexpected var, use let or const instead.
 
-![image](https://github.com/IBM-S/INF225-2024-1-GRUPO-17/assets/65192356/1b5416ba-7a9c-4efc-94de-cb7a497e7a9c)
+![image](https://github.com/IBM-S/INF225-2024-1-GRUPO-17/assets/65192356/7a9adfcb-115b-4be8-8f79-37c55f255ec4)
+
 
 Este problema básicamente es el mal uso de la declaración con "var", y la solución es cambiarlo por "let" o por "const". En este caso, la aplicación reconoce esto como una severidad alta. Las consecuencias de este problema son varias, entre ellas están el function-scoped y hoisting.
 
