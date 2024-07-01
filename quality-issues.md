@@ -33,6 +33,6 @@ Basado en la información de los Issues que nos mencionaba SonarQube como tags c
 
 Luego de todo lo anterior asi que quedo las issues totales, el antes y el despues:
 
-![image](https://github.com/IBM-S/INF225-2024-1-GRUPO-17/assets/65192356/8b261e27-799a-4d5b-8d23-a3143109abcd)
+![image](https://github.com/IBM-S/INF225-2024-1-GRUPO-17/assets/65192356/e8b4e66a-d7fb-41cb-b10a-f8ab78ea2556)
 
 Disminuyendo las Issues en aproximadamente un 90%.
