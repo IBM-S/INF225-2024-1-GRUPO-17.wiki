@@ -1,6 +1,6 @@
 Cuando hicimos el analisis se nos mostro lo siguiente:
 
-![image](https://github.com/IBM-S/INF225-2024-1-GRUPO-17/assets/65192356/3ad0dc88-1800-41f0-a1a9-b05ff014fd93)
+![image](https://github.com/IBM-S/INF225-2024-1-GRUPO-17/assets/65192356/14bbc09d-0dfc-4a75-88b7-2c8578919681)
 
 De las cuales elegimos las siguientes Quality Issues a mejorar:
 
