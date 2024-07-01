@@ -1,8 +1,7 @@
-# 1 Quality issue
+# 1 Quality issue: Unexpected var, use let or const instead.
 
+![image](https://github.com/IBM-S/INF225-2024-1-GRUPO-17/assets/65192356/3ad0dc88-1800-41f0-a1a9-b05ff014fd93)
 
-
-# 2 Quality issue: Unexpected var, use let or const instead.
 
 Este problema básicamente es el mal uso de la declaración con "var", y la solución es cambiarlo por "let" o por "const". En este caso, la aplicación reconoce esto como una severidad alta. Las consecuencias de este problema son varias, entre ellas están el function-scoped y hoisting.
 
