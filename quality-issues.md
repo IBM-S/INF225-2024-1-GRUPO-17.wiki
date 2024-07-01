@@ -2,7 +2,7 @@ Cuando hicimos el analisis se nos mostro lo siguiente:
 
 ![image](https://github.com/IBM-S/INF225-2024-1-GRUPO-17/assets/65192356/3ad0dc88-1800-41f0-a1a9-b05ff014fd93)
 
-De las cuales elegimos las siguientes Quality Issues a mejorar
+De las cuales elegimos las siguientes Quality Issues a mejorar:
 
 # 1 Quality issue: Unexpected var, use let or const instead.
 
